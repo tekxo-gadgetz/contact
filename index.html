@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg:#0f0f0f; /* black */
+      --card:#1a1a1a; /* dark gray */
+      --accent:#0b74ff; /* blue */
+      --muted:#9ca3af; /* light gray */
+      --radius:16px;
+      --max-w:1100px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      padding: 40px 16px;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--accent);
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 8px 30px rgba(11, 116, 255, 0.1);
+      margin-bottom: 20px;
+    }
+
+    .person {
+      margin-bottom: 25px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+
+    .person:last-child {
+      border-bottom: none;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 20px;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .links a {
+      display: block;
+      text-decoration: none;
+      color: var(--accent);
+      margin: 6px 0;
+      font-size: 15px;
+      transition: 0.2s;
+      word-break: break-all;
+    }
+
+    .links a:hover {
+      opacity: 0.6;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Contact Us</h1>
+
+    <div class="card">
+      <div class="person">
+        <h2 style="font-size:22px;font-weight:700;color:var(--accent)">TEKXO GADGETZ</h2>
+        <div class="links" style="margin-top:14px;">
+          <a href="https://www.instagram.com/tekxo_gadgetz/?utm_source=ig_web_button_share_sheet" target="_blank" style="background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-align:center;max-width:220px;">Instagram Profile</a>
+          <a href="https://wa.me/918139072654" target="_blank" style="background:#1f2937;color:#fff;padding:10px 14px;border-radius:10px;text-align:center;max-width:220px;">WhatsApp Chat</a>
+        </div>
+      </div>
+
+    <div class="card">
+      <div class="person">
+        <h2 style="font-size:22px;font-weight:700;color:var(--accent)">PARTNERS</h2>
+        <div class="links" style="margin-top:14px;">
+          <a href="https://www.instagram.com/deepu_krishnan.u/?utm_source=ig_web_button_share_sheet" target="_blank" style="background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-align:center;max-width:220px;">Instagram Profile</a>
+          <a href="https://wa.me/918139072654" target="_blank" style="background:#1f2937;color:#fff;padding:10px 14px;border-radius:10px;text-align:center;max-width:220px;">WhatsApp Chat</a>
+        </div>
+      </div>
+
+      <div class="person">
+        <h2 style="font-size:22px;font-weight:700;color:var(--accent)"></h2>
+        <div class="links" style="margin-top:14px;">
+          <a href="https://www.instagram.com/zreeh_gk/?utm_source=ig_web_button_share_sheet" target="_blank" style="background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-align:center;max-width:220px;">Instagram Profile</a>
+          <a href="https://wa.me/917560948414" target="_blank" style="background:#1f2937;color:#fff;padding:10px 14px;border-radius:10px;text-align:center;max-width:220px;">WhatsApp Chat</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>© <span i
+   <div>
+        <footer>© <span id="year"></span> All Rights Reserved</footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
